@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CoreHris.Api/CoreHris.Api.csproj" />
+  <Project Path="CoreHris.UnitTests/CoreHris.UnitTests.csproj" />
+</Solution>

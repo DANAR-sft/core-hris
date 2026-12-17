@@ -1,0 +1,11 @@
+@CoreHris.API_HostAddress = http://localhost:5236
+
+GET {{CoreHris.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{CoreHris.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
