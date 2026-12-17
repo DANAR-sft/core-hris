@@ -78,3 +78,108 @@ export interface CreateLeaveRequestPayload {
   endDate: string
   reason: string
 }
+
+export interface BranchLookup {
+  id: string
+  code: string
+  name: string
+  timeZoneId: string
+}
+
+export interface EmployeeLookup {
+  id: string
+  employeeCode: string
+  fullName: string
+  position: string
+  branchId: string
+  branchName: string
+  timeZoneId: string
+}
+
+export interface ShiftTemplate {
+  id: string
+  branchId: string
+  branchName: string
+  timeZoneId: string
+  code: string
+  name: string
+  startTime: string
+  endTime: string
+  gracePeriodMinutes: number
+  isOvernight: boolean
+  isActive: boolean
+}
+
+export interface CreateShiftTemplatePayload {
+  branchId: string
+  code: string
+  name: string
+  startTime: string
+  endTime: string
+  gracePeriodMinutes: number
+}
+
+export interface ShiftAssignment {
+  id: string
+  employeeId: string
+  employeeCode: string
+  employeeName: string
+  branchId: string
+  branchName: string
+  timeZoneId: string
+  shiftTemplateId: string
+  shiftCode: string
+  shiftName: string
+  workDate: string
+  scheduledStartUtc: string
+  scheduledEndUtc: string
+  scheduledStartLocal: string
+  scheduledEndLocal: string
+  isOvernight: boolean
+  gracePeriodMinutes: number
+  notes: string | null
+  attendanceStatus: AttendanceStatus | null
+  hasClockedIn: boolean
+  hasClockedOut: boolean
+}
+
+export interface AssignShiftPayload {
+  employeeId: string
+  shiftTemplateId: string
+  workDate: string
+  notes: string | null
+}
+
+export interface AttendanceLog {
+  id: string
+  employeeId: string
+  employeeName: string
+  shiftAssignmentId: string
+  shiftName: string
+  workDate: string
+  timeZoneId: string
+  scheduledStartLocal: string
+  scheduledEndLocal: string
+  clockInUtc: string
+  clockInLocal: string
+  clockOutUtc: string | null
+  clockOutLocal: string | null
+  lateMinutes: number
+  earlyLeaveMinutes: number
+  status: AttendanceStatus
+  clockInNote: string | null
+}
+
+export interface ClockInPayload {
+  shiftAssignmentId: string
+  note: string | null
+}
+
+export interface ClockOutPayload {
+  shiftAssignmentId: string
+}
+
+export interface ReviewLeavePayload {
+  approve: boolean
+  reviewNote: string | null
+}
