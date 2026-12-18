@@ -98,11 +98,6 @@ using (var scope = app.Services.CreateScope())
     await DbInitializer.SeedAsync(db);
 }
 
-if (app.Environment.IsDevelopment())
-{
-    app.UseHttpsRedirection();
-}
-
 app.UseCors("FrontendPolicy");
 app.UseAuthentication();
 app.UseAuthorization();
