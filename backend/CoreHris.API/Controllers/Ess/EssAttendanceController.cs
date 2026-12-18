@@ -1,10 +1,10 @@
-using CoreHris.Api.Common;
-using CoreHris.Api.DTOs.Ess;
-using CoreHris.Api.Services.Interfaces;
+using CoreHris.API.Common;
+using CoreHris.API.DTOs.Ess;
+using CoreHris.API.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CoreHris.Api.Controllers.Ess;
+namespace CoreHris.API.Controllers.Ess;
 
 [ApiController]
 [Route("api/ess/attendance")]

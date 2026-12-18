@@ -1,7 +1,7 @@
-using CoreHris.Api.Domain.Entities;
+using CoreHris.API.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
-namespace CoreHris.Api.Data;
+namespace CoreHris.API.Data;
 
 public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
 {

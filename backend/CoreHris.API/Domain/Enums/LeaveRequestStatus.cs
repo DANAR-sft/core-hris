@@ -1,4 +1,4 @@
-namespace CoreHris.Api.Domain.Enums;
+namespace CoreHris.API.Domain.Enums;
 
 public enum LeaveRequestStatus
 {

@@ -1,10 +1,10 @@
 using System.Security.Claims;
 using System.Text;
 using System.Text.Json.Serialization;
-using CoreHris.Api.Common;
-using CoreHris.Api.Data;
-using CoreHris.Api.Services.Implementations;
-using CoreHris.Api.Services.Interfaces;
+using CoreHris.API.Common;
+using CoreHris.API.Data;
+using CoreHris.API.Services.Implementations;
+using CoreHris.API.Services.Interfaces;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;

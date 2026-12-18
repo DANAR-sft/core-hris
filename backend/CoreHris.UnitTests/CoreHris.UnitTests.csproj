@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\CoreHris.Api\CoreHris.Api.csproj" />
+    <ProjectReference Include="..\CoreHris.API\CoreHris.API.csproj" />
   </ItemGroup>
 
 </Project>

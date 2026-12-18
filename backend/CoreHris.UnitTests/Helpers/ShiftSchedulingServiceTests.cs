@@ -1,8 +1,8 @@
-using CoreHris.Api.Common;
-using CoreHris.Api.Domain.Entities;
-using CoreHris.Api.Domain.Enums;
-using CoreHris.Api.DTOs.Admin;
-using CoreHris.Api.Services.Implementations;
+using CoreHris.API.Common;
+using CoreHris.API.Domain.Entities;
+using CoreHris.API.Domain.Enums;
+using CoreHris.API.DTOs.Admin;
+using CoreHris.API.Services.Implementations;
 using CoreHris.UnitTests.Helpers;
 using Xunit;
 

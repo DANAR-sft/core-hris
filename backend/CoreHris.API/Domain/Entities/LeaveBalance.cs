@@ -1,4 +1,4 @@
-namespace CoreHris.Api.Domain.Entities;
+namespace CoreHris.API.Domain.Entities;
 
 public class LeaveBalance : BaseEntity
 {

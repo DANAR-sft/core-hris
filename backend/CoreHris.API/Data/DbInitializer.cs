@@ -1,8 +1,8 @@
-using CoreHris.Api.Domain.Entities;
-using CoreHris.Api.Domain.Enums;
+using CoreHris.API.Domain.Entities;
+using CoreHris.API.Domain.Enums;
 using Microsoft.EntityFrameworkCore;
 
-namespace CoreHris.Api.Data;
+namespace CoreHris.API.Data;
 
 public static class DbInitializer
 {

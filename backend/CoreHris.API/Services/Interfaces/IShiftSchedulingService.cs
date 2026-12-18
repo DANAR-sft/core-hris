@@ -1,6 +1,6 @@
-using CoreHris.Api.DTOs.Admin;
+using CoreHris.API.DTOs.Admin;
 
-namespace CoreHris.Api.Services.Interfaces;
+namespace CoreHris.API.Services.Interfaces;
 
 public interface IShiftSchedulingService
 {

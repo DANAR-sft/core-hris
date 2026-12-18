@@ -1,9 +1,9 @@
-using CoreHris.Api.Data;
+using CoreHris.API.Data;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace CoreHris.Api.Controllers.Admin;
+namespace CoreHris.API.Controllers.Admin;
 
 public record BranchLookupDto(Guid Id, string Code, string Name, string TimeZoneId);
 public record EmployeeLookupDto(Guid Id, string EmployeeCode, string FullName, string Position, Guid BranchId, string BranchName, string TimeZoneId);

@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CoreHris.Api.Common;
+namespace CoreHris.API.Common;
 
 public class GlobalExceptionHandler(
     IProblemDetailsService problemDetailsService,

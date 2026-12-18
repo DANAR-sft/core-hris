@@ -1,11 +1,11 @@
-using CoreHris.Api.Common;
-using CoreHris.Api.Domain.Enums;
-using CoreHris.Api.DTOs.Ess;
-using CoreHris.Api.Services.Interfaces;
+using CoreHris.API.Common;
+using CoreHris.API.Domain.Enums;
+using CoreHris.API.DTOs.Ess;
+using CoreHris.API.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CoreHris.Api.Controllers.Admin;
+namespace CoreHris.API.Controllers.Admin;
 
 [ApiController]
 [Route("api/admin/leaves")]

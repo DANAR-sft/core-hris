@@ -1,12 +1,12 @@
-using CoreHris.Api.Common;
-using CoreHris.Api.Data;
-using CoreHris.Api.Domain.Entities;
-using CoreHris.Api.Domain.Enums;
-using CoreHris.Api.DTOs.Admin;
-using CoreHris.Api.Services.Interfaces;
+using CoreHris.API.Common;
+using CoreHris.API.Data;
+using CoreHris.API.Domain.Entities;
+using CoreHris.API.Domain.Enums;
+using CoreHris.API.DTOs.Admin;
+using CoreHris.API.Services.Interfaces;
 using Microsoft.EntityFrameworkCore;
 
-namespace CoreHris.Api.Services.Implementations;
+namespace CoreHris.API.Services.Implementations;
 
 public class ShiftSchedulingService(AppDbContext context) : IShiftSchedulingService
 {

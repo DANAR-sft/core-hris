@@ -1,4 +1,4 @@
-using CoreHris.Api.Common;
+using CoreHris.API.Common;
 using Xunit;
 
 namespace CoreHris.UnitTests;

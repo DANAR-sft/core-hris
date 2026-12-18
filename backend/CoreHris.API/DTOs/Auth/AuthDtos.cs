@@ -1,4 +1,4 @@
-namespace CoreHris.Api.DTOs.Auth;
+namespace CoreHris.API.DTOs.Auth;
 
 public record LoginRequest(string Email, string Password);
 

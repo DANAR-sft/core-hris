@@ -1,6 +1,6 @@
-using CoreHris.Api.Domain.Enums;
+using CoreHris.API.Domain.Enums;
 
-namespace CoreHris.Api.Domain.Entities;
+namespace CoreHris.API.Domain.Entities;
 
 public class AttendanceLog : BaseEntity
 {

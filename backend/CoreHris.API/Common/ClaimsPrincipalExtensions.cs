@@ -1,7 +1,7 @@
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 
-namespace CoreHris.Api.Common;
+namespace CoreHris.API.Common;
 
 public static class ClaimsPrincipalExtensions
 {

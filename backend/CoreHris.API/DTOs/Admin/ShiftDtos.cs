@@ -1,4 +1,4 @@
-namespace CoreHris.Api.DTOs.Admin;
+namespace CoreHris.API.DTOs.Admin;
 
 public record CreateShiftTemplateRequest(
     Guid BranchId,

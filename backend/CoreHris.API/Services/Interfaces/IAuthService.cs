@@ -1,6 +1,6 @@
-using CoreHris.Api.DTOs.Auth;
+using CoreHris.API.DTOs.Auth;
 
-namespace CoreHris.Api.Services.Interfaces;
+namespace CoreHris.API.Services.Interfaces;
 
 public interface IAuthService
 {

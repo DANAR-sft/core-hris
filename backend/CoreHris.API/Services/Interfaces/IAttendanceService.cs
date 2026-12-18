@@ -1,7 +1,7 @@
-using CoreHris.Api.Domain.Enums;
-using CoreHris.Api.DTOs.Ess;
+using CoreHris.API.Domain.Enums;
+using CoreHris.API.DTOs.Ess;
 
-namespace CoreHris.Api.Services.Interfaces;
+namespace CoreHris.API.Services.Interfaces;
 
 public interface IAttendanceService
 {

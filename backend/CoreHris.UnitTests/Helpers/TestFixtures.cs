@@ -1,7 +1,7 @@
-using CoreHris.Api.Common;
-using CoreHris.Api.Data;
-using CoreHris.Api.Domain.Entities;
-using CoreHris.Api.Domain.Enums;
+using CoreHris.API.Common;
+using CoreHris.API.Data;
+using CoreHris.API.Domain.Entities;
+using CoreHris.API.Domain.Enums;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 

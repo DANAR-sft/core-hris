@@ -1,16 +1,16 @@
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
-using CoreHris.Api.Common;
-using CoreHris.Api.Data;
-using CoreHris.Api.Domain.Entities;
-using CoreHris.Api.DTOs.Auth;
-using CoreHris.Api.Services.Interfaces;
+using CoreHris.API.Common;
+using CoreHris.API.Data;
+using CoreHris.API.Domain.Entities;
+using CoreHris.API.DTOs.Auth;
+using CoreHris.API.Services.Interfaces;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 
-namespace CoreHris.Api.Services.Implementations;
+namespace CoreHris.API.Services.Implementations;
 
 public class AuthService(
     AppDbContext context,

@@ -1,4 +1,4 @@
-namespace CoreHris.Api.Common;
+namespace CoreHris.API.Common;
 
 public class JwtOptions
 {

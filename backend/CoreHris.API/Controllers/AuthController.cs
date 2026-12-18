@@ -1,10 +1,10 @@
-using CoreHris.Api.Common;
-using CoreHris.Api.DTOs.Auth;
-using CoreHris.Api.Services.Interfaces;
+using CoreHris.API.Common;
+using CoreHris.API.DTOs.Auth;
+using CoreHris.API.Services.Interfaces;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
-namespace CoreHris.Api.Controllers;
+namespace CoreHris.API.Controllers;
 
 [ApiController]
 [Route("api/auth")]

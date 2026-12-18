@@ -1,4 +1,4 @@
-namespace CoreHris.Api.DTOs.Ess;
+namespace CoreHris.API.DTOs.Ess;
 
 public record LeaveTypeDto(
     Guid Id,
